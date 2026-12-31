@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.6",
+    "version":  "1.6.1",
     "notes":  [
-                  "Push Notifications support enabled"
+                  "Sign in with your admin email \u0026 password to access Admin Panel inside the app"
               ],
-    "message":  "Quick 1.38 MB update ready.",
+    "message":  "Quick 1.38 MB update: Server-verified In-App Admin Panel access!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  14
 }
