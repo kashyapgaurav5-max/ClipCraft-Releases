@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "2.0",
+    "version":  "2.0.1",
     "notes":  [
-                  "Aligned to Clip Craft v2.0"
+                  "Tap Save -\u003e Remove Watermark (Watch 1 Ad or Use 1 Credit)"
               ],
-    "message":  "Quick 1.38 MB update ready.",
+    "message":  "Quick 1.38 MB update: Remove Watermark button right on Save screen!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  18
 }
