@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.2.2",
+    "version":  "2.2.3",
     "notes":  [
-                  "6s timeout on Start.io so Monetag fallback triggers immediately, plus dark tag text in Light Mode."
+                  "Fixed Light Mode tags selector (:root[data-theme=light]) and 3.5s fast ad fallback."
               ],
-    "message":  "Quick 1.42 MB update: Fixed ad spinner timeout & light mode tags!",
+    "message":  "Quick 1.42 MB update: Fixed Light Mode tags & fast ad fallback!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  21
 }
