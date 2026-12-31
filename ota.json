@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.0.2",
+    "version":  "2.0.3",
     "notes":  [
-                  "Added colorful ClipCraft badge watermark in upper-safe area on free clips"
+                  "Watermark now sits in the bottom-right safe area (above Shorts/Reels UI)"
               ],
-    "message":  "Quick 1.42 MB update: Stylish colorful ClipCraft watermark!",
+    "message":  "Quick 1.42 MB update: ClipCraft watermark placed at bottom-right safe area!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  18
 }
