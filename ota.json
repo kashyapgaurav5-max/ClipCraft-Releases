@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.1.2",
+    "version":  "2.2",
     "notes":  [
-                  "Added visible Ad Banner space above Your Shorts and bottom clearance for Start.io banner."
+                  "Live Start.io video ads, home banner ad, and watermark-removal rewards."
               ],
-    "message":  "Quick 1.42 MB update: Ad Banner space added above Your Shorts!",
+    "message":  "Clip Craft v2.2 is live with Start.io ads!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  20
+    "minCode":  21
 }
