@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.7",
+    "version":  "1.8",
     "notes":  [
-                  "Aligned to Clip Craft v1.7"
+                  "Aligned to Clip Craft v1.8"
               ],
     "message":  "Quick 1.38 MB update ready.",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  15
+    "minCode":  16
 }
