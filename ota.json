@@ -1,0 +1,11 @@
+﻿{
+    "size":  "1.38 MB",
+    "version":  "1.4.1",
+    "notes":  [
+                  "Adjust \u0026 zoom your profile photo before saving",
+                  "Updated Privacy Policy and Terms of Use"
+              ],
+    "message":  "Quick 1.38 MB update: Circular drag-and-zoom profile photo cropper!",
+    "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
+    "minCode":  12
+}
