@@ -1,11 +1,11 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.8.2",
+    "version":  "1.8.3",
     "notes":  [
-                  "Fixed Light Mode text contrast on the Update Clip Craft dialog",
-                  "Aligned the About Clip Craft arrow symmetrically in Profile"
+                  "Fixed Watch Ad button to launch Unity Rewarded Video Ads",
+                  "Activated Home Banner Ad \u0026 Interstitial Ads"
               ],
-    "message":  "Quick 1.38 MB update: Light mode update card fix \u0026 symmetric About arrow!",
+    "message":  "Quick 1.38 MB update: Activates Unity Video \u0026 Banner Ads!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  16
 }
