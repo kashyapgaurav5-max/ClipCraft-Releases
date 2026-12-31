@@ -1,11 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.8.3",
+    "version":  "1.9",
     "notes":  [
-                  "Fixed Watch Ad button to launch Unity Rewarded Video Ads",
-                  "Activated Home Banner Ad \u0026 Interstitial Ads"
+                  "Aligned to Clip Craft v1.9"
               ],
-    "message":  "Quick 1.38 MB update: Activates Unity Video \u0026 Banner Ads!",
+    "message":  "Quick 1.38 MB update ready.",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  16
+    "minCode":  17
 }
