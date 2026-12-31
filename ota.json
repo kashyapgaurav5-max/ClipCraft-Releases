@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.2.1",
+    "version":  "2.2.2",
     "notes":  [
-                  "Added Monetag Direct Link fallback when Start.io has no fill."
+                  "6s timeout on Start.io so Monetag fallback triggers immediately, plus dark tag text in Light Mode."
               ],
-    "message":  "Quick 1.42 MB update: Monetag fallback added for 100% ad fill!",
+    "message":  "Quick 1.42 MB update: Fixed ad spinner timeout & light mode tags!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  21
 }
