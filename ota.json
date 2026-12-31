@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.0.3",
+    "version":  "2.1",
     "notes":  [
-                  "Watermark now sits in the bottom-right safe area (above Shorts/Reels UI)"
+                  "Integrated Start.io SDK for direct APK video ads, banners, and watermark-removal rewards."
               ],
-    "message":  "Quick 1.42 MB update: ClipCraft watermark placed at bottom-right safe area!",
+    "message":  "Clip Craft v2.1 is live with Start.io video ads!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  18
+    "minCode":  19
 }
