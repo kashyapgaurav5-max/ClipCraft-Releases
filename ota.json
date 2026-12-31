@@ -1,11 +1,11 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.5",
+    "version":  "1.5.1",
     "notes":  [
-                  "Circular drag-and-zoom profile photo cropper",
-                  "Updated Privacy Policy and Terms of Use"
+                  "Removed dark bottom curve under profile avatar",
+                  "Clean soft shadow across Light \u0026 Dark themes"
               ],
-    "message":  "Quick 1.38 MB update ready.",
+    "message":  "Quick 1.38 MB update: Clean circular avatar border \u0026 light-mode polish!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  13
 }
