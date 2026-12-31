@@ -1,10 +1,11 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.6.2",
+    "version":  "1.6.3",
     "notes":  [
-                  "Personalized push notifications now link your name automatically"
+                  "Moved Legal \u0026 Account Deletion links cleanly to Profile",
+                  "Added 1-tap expandable About Clip Craft section in Profile"
               ],
-    "message":  "Quick 1.38 MB update: Links your profile name with push notifications!",
+    "message":  "Quick 1.38 MB update: Cleaner Settings \u0026 FAQ-style About in Profile!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  14
 }
