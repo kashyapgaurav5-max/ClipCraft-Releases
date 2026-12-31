@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.2",
+    "version":  "2.2.1",
     "notes":  [
-                  "Live Start.io video ads, home banner ad, and watermark-removal rewards."
+                  "Added Monetag Direct Link fallback when Start.io has no fill."
               ],
-    "message":  "Clip Craft v2.2 is live with Start.io ads!",
+    "message":  "Quick 1.42 MB update: Monetag fallback added for 100% ad fill!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  21
 }
