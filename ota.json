@@ -1,11 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.6.3",
+    "version":  "1.7",
     "notes":  [
-                  "Moved Legal \u0026 Account Deletion links cleanly to Profile",
-                  "Added 1-tap expandable About Clip Craft section in Profile"
+                  "Aligned to Clip Craft v1.7"
               ],
-    "message":  "Quick 1.38 MB update: Cleaner Settings \u0026 FAQ-style About in Profile!",
+    "message":  "Quick 1.38 MB update ready.",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  14
+    "minCode":  15
 }
