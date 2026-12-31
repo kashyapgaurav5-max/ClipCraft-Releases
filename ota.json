@@ -1,10 +1,11 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.8.1",
+    "version":  "1.8.2",
     "notes":  [
-                  "Watermark removal now costs just 1 Credit per clip"
+                  "Fixed Light Mode text contrast on the Update Clip Craft dialog",
+                  "Aligned the About Clip Craft arrow symmetrically in Profile"
               ],
-    "message":  "Quick 1.38 MB update: 1 Credit (1 Ad) removes watermark per clip!",
+    "message":  "Quick 1.38 MB update: Light mode update card fix \u0026 symmetric About arrow!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  16
 }
