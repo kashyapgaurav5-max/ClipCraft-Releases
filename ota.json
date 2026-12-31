@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.42 MB",
-    "version":  "2.1.1",
+    "version":  "2.1.2",
     "notes":  [
-                  "Enabled Start.io Test Ads mode for immediate ad testing."
+                  "Added visible Ad Banner space above Your Shorts and bottom clearance for Start.io banner."
               ],
-    "message":  "Clip Craft v2.1.1 (Start.io Test Ads) is live!",
+    "message":  "Quick 1.42 MB update: Ad Banner space added above Your Shorts!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  20
 }
