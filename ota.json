@@ -1,10 +1,10 @@
 ﻿{
     "size":  "1.38 MB",
-    "version":  "1.5.2",
+    "version":  "1.6",
     "notes":  [
-                  "Settings now displays the exact OTA version (1.5.2)"
+                  "Push Notifications support enabled"
               ],
-    "message":  "Quick 1.38 MB update: Displays exact OTA version in Settings!",
+    "message":  "Quick 1.38 MB update ready.",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
-    "minCode":  13
+    "minCode":  14
 }
