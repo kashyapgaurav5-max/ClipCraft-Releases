@@ -1,10 +1,10 @@
 ﻿{
-    "size":  "1.38 MB",
-    "version":  "2.0.1",
+    "size":  "1.42 MB",
+    "version":  "2.0.2",
     "notes":  [
-                  "Tap Save -\u003e Remove Watermark (Watch 1 Ad or Use 1 Credit)"
+                  "Added colorful ClipCraft badge watermark in upper-safe area on free clips"
               ],
-    "message":  "Quick 1.38 MB update: Remove Watermark button right on Save screen!",
+    "message":  "Quick 1.42 MB update: Stylish colorful ClipCraft watermark!",
     "url":  "https://raw.githubusercontent.com/kashyapgaurav5-max/ClipCraft-Releases/main/clipcraft-ota.zip",
     "minCode":  18
 }
